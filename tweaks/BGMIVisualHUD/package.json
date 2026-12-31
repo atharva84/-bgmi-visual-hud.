@@ -1,0 +1,21 @@
+{
+  "id": "com.yourname.bgmi.visualhud",
+  "name": "BGMI Visual HUD",
+  "version": "1.0.0",
+  "author": "You",
+  "section": "Apps",
+  "app": "com.pubg.imobile",
+  "description": "Minimal dark translucent floating HUD with device info, battery/thermal status, session timer, and customizable position.",
+  "prefs": [
+    { "key": "visible", "title": "Show Floating HUD", "kind": "switch", "default": true },
+    { "key": "compact", "title": "Compact Pill Mode", "kind": "switch", "default": false },
+    { "key": "position", "title": "Preset Position", "kind": "choice", "default": "Top Right", "options": ["Top Left", "Top Right", "Bottom Left", "Bottom Right"] },
+    { "key": "offsetX", "title": "Horizontal Offset (pt)", "kind": "slider", "default": 16, "min": 0, "max": 300, "step": 2 },
+    { "key": "offsetY", "title": "Vertical Offset (pt)", "kind": "slider", "default": 48, "min": 0, "max": 300, "step": 2 },
+    { "key": "opacity", "title": "Panel Opacity (%)", "kind": "slider", "default": 85, "min": 30, "max": 100, "step": 5 },
+    { "key": "showBattery", "title": "Show Battery & Thermal", "kind": "switch", "default": true },
+    { "key": "showDevice", "title": "Show Device & iOS", "kind": "switch", "default": true },
+    { "key": "showTimer", "title": "Show Session Timer", "kind": "switch", "default": true },
+    { "kind": "note", "title": "Visual-only HUD for BGMI (com.pubg.imobile). Drag the panel on screen to move it, or tap its header dot to collapse/expand." }
+  ]
+}
