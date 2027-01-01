@@ -1,0 +1,15 @@
+{
+  "id": "com.example.bgmifpsmeter",
+  "name": "BGMI Real FPS Meter",
+  "version": "1.0",
+  "author": "Your Name",
+  "app": "com.pubg.imobile",
+  "description": "Real-time FPS counter and mini sparkline graph measured from actual presented Metal frames.",
+  "prefs": [
+    { "key": "enabled", "title": "Enable FPS Meter", "kind": "switch", "default": true },
+    { "key": "windowMs", "title": "Sample Window (ms)", "kind": "slider", "default": 500, "min": 250, "max": 2000, "step": 250 },
+    { "key": "graphWidth", "title": "Graph Samples", "kind": "slider", "default": 24, "min": 10, "max": 48, "step": 2 },
+    { "key": "maxScale", "title": "Graph Max FPS Scale", "kind": "slider", "default": 120, "min": 60, "max": 120, "step": 30 },
+    { "key": "logGraph", "title": "Show Mini Graph", "kind": "switch", "default": true }
+  ]
+}
