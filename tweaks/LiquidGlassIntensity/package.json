@@ -1,0 +1,16 @@
+{
+  "id": "com.yourname.sb.liquidglass",
+  "name": "Liquid Glass Intensity",
+  "version": "1.0.0",
+  "author": "You",
+  "section": "Appearance",
+  "description": "Adjusts Liquid Glass, blur, and material intensity across SpringBoard (Dock, Folders, Control Center, Lock Screen, Switcher).",
+  "prefs": [
+    { "key": "intensity", "title": "Glass Intensity (%)", "kind": "slider", "default": 50, "min": 0, "max": 100, "step": 5 },
+    { "key": "applyGlass", "title": "Adjust Glass & Blur Views", "kind": "switch", "default": true },
+    { "key": "applyMaterials", "title": "Adjust Material Layers", "kind": "switch", "default": true },
+    { "key": "dockMode", "title": "Dock Glass", "kind": "choice", "default": "Follow Slider", "options": ["Follow Slider", "Stock (100%)", "Clear (0%)"] },
+    { "key": "debugLog", "title": "Log Detected Glass Classes", "kind": "switch", "default": false },
+    { "kind": "note", "title": "SpringBoard-only: affects Home Screen, Dock, Folders, Lock Screen, Control Center, and App Switcher. Jinsb cannot apply one SpringBoard script inside separate App Store/system apps." }
+  ]
+}
