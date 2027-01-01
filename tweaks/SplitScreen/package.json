@@ -1,0 +1,19 @@
+{
+  "id": "com.yourname.sb.splitscreen",
+  "name": "SplitScreen (MilkyWay)",
+  "version": "1.0.0",
+  "author": "You",
+  "section": "Multitasking",
+  "description": "Snaps Jinsb's built-in MilkyWay floating windows into a 2-app Split Screen layout (Top/Bottom or Side-by-Side).",
+  "prefs": [
+    { "key": "direction", "title": "Split Direction", "kind": "choice", "default": "Auto", "options": ["Auto", "Top / Bottom", "Left / Right"] },
+    { "key": "ratio", "title": "Split Ratio", "kind": "choice", "default": "50 / 50", "options": ["50 / 50", "60 / 40", "40 / 60"] },
+    { "key": "singleMode", "title": "When 1 Window Is Open", "kind": "choice", "default": "Top / Left Half", "options": ["Top / Left Half", "Bottom / Right Half", "Leave Free"] },
+    { "key": "lockLayout", "title": "Lock Split Positions", "kind": "switch", "default": false },
+    { "key": "gap", "title": "Gap Between Windows (pt)", "kind": "slider", "default": 6, "min": 0, "max": 24, "step": 2 },
+    { "key": "topMargin", "title": "Top Margin (pt)", "kind": "slider", "default": 58, "min": 0, "max": 100, "step": 2 },
+    { "key": "bottomMargin", "title": "Bottom Margin (pt)", "kind": "slider", "default": 28, "min": 0, "max": 80, "step": 2 },
+    { "key": "sideMargin", "title": "Side Margin (pt)", "kind": "slider", "default": 6, "min": 0, "max": 32, "step": 2 },
+    { "kind": "note", "title": "Requires Jinsb's built-in MilkyWay tweak to be ON. Open 1 or 2 apps in MilkyWay (long-press an app in the App Switcher, or long-press an icon -> Open in Window) and they will snap into Split Screen." }
+  ]
+}
